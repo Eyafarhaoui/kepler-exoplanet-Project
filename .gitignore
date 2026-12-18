@@ -5,3 +5,4 @@ __pycache__/
 .vscode/
 mlruns/
 mlflow.db
+mlartifacts/
