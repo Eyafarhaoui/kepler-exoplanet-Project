@@ -1,0 +1,12 @@
+numpy
+pandas==2.3.3
+scikit-learn>=1.7.2
+matplotlib
+seaborn
+xgboost
+lightgbm
+jupyter
+ipykernel
+python-dotenv
+mlflow
+dvc

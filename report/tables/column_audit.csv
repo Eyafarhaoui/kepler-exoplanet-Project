@@ -1,0 +1,157 @@
+column,dtype,n_missing,pct_missing,n_unique,n_unique_incl_nan,top_value_share,definition,is_empty,is_constant,constant_among_non_missing,category,reason
+rowid,int64,0,0.0,20367,20367,4.909903274905484e-05,(no definition),False,False,False,2. Identifier,Row index (no definition; sorted by star)
+kepid,int64,0,0.0,12669,12669,0.00039279226199243875,KepID,False,False,False,2. Identifier,Star ID: used only as the GROUP variable
+tce_plnt_num,int64,0,0.0,8,8,0.6220356458977758,Planet Number,False,False,False,9. Needs further investigation,Order in which the signal was found around its star; unclear meaning
+tce_rogue_flag,float64,20367,100.0,0,1,1.0,Rogue Flag,True,False,False,4. Empty feature,100% missing
+tce_delivname,object,0,0.0,1,1,1.0,Delivery Name,False,True,False,3. Metadata,Data-release name (same for all rows)
+rowupdate,object,0,0.0,1,1,1.0,Date of Last Update,False,True,False,3. Metadata,Date of last archive update
+tce_datalink_dvs,object,0,0.0,20367,20367,4.909903274905484e-05,Link to DV Summary,False,False,False,2. Identifier,URL containing the star ID
+tce_datalink_dvr,object,0,0.0,12669,12669,0.00039279226199243875,Link to DV Report,False,False,False,2. Identifier,URL containing the star ID
+tce_period,float64,0,0.0,19308,19308,0.0004909903274905484,Orbital Period [days],False,False,False,6. Potential numerical input,
+tce_period_err,float64,0,0.0,19104,19104,0.05199587568124908,Orbital Period Unc. [days],False,False,False,6. Potential numerical input,
+tce_time0bk,float64,0,0.0,8021,8021,0.0014238719497225904,Transit Epoch [BKJD],False,False,False,9. Needs further investigation,"Epoch of first transit (observation time, not a physical property)"
+tce_time0bk_err,float64,0,0.0,19171,19171,0.05199587568124908,Transit Epoch Unc. [BKJD],False,False,False,9. Needs further investigation,Epoch uncertainty (identical stats to tce_time0_err)
+tce_time0,float64,0,0.0,50,50,0.5297294643295527,Transit Epoch [BJD],False,False,False,9. Needs further investigation,Coarse duplicate of tce_time0bk (BJD)
+tce_time0_err,float64,0,0.0,19171,19171,0.05199587568124908,Transit Epoch Unc. [BJD],False,False,False,9. Needs further investigation,Epoch uncertainty (identical stats to tce_time0bk_err)
+tce_ror,float64,0,0.0,20220,20220,0.0069720626503657875,Planet-Star Radius Ratio,False,False,False,6. Potential numerical input,
+tce_ror_err,float64,0,0.0,19308,19308,0.05199587568124908,Planet-Star Radius Ratio Unc.,False,False,False,6. Potential numerical input,
+tce_dor,float64,0,0.0,20355,20355,9.819806549810969e-05,Planet-Star Distance over Star Radius,False,False,False,6. Potential numerical input,
+tce_dor_err,float64,0,0.0,19308,19308,0.05199587568124908,Planet-Star Distance over Star Radius Unc.,False,False,False,6. Potential numerical input,
+tce_incl,float64,0,0.0,4996,4996,0.01438601659547307,Inclination [deg],False,False,False,6. Potential numerical input,
+tce_incl_err,float64,0,0.0,14211,14211,0.05199587568124908,Inclination Unc. [deg],False,False,False,6. Potential numerical input,
+tce_impact,float64,0,0.0,8393,8393,0.06864044778317867,Impact Parameter,False,False,False,6. Potential numerical input,
+tce_impact_err,float64,0,0.0,14548,14548,0.05199587568124908,Impact Parameter Unc.,False,False,False,6. Potential numerical input,
+tce_duration,float64,0,0.0,7568,7568,0.012618451416507095,Transit Duration [hrs],False,False,False,6. Potential numerical input,
+tce_duration_err,float64,0,0.0,12532,12532,0.05199587568124908,Transit Duration Unc. [hrs],False,False,False,6. Potential numerical input,
+tce_ingress,float64,0,0.0,11997,11997,0.0017675651789659744,Ingress Duration [hrs],False,False,False,6. Potential numerical input,
+tce_ingress_err,float64,0,0.0,11362,11362,0.05199587568124908,Ingress Duration Unc. [hrs],False,False,False,6. Potential numerical input,
+tce_depth,float64,0,0.0,13291,13291,0.0006873864584867678,Transit Depth [ppm],False,False,False,6. Potential numerical input,
+tce_depth_err,float64,0,0.0,10980,10980,0.05199587568124908,Transit Depth Unc. [ppm],False,False,False,6. Potential numerical input,
+tce_eccen,int64,0,0.0,1,1,1.0,Eccentricity,False,True,False,5. Constant feature,Single value in all rows
+tce_eccen_err,int64,0,0.0,1,1,1.0,Eccentricity  Unc.,False,True,False,5. Constant feature,Single value in all rows
+tce_longp,int64,0,0.0,1,1,1.0,Long. of Periastron [deg],False,True,False,5. Constant feature,Single value in all rows
+tce_longp_err,int64,0,0.0,1,1,1.0,Long. of Periastron Unc. [deg],False,True,False,5. Constant feature,Single value in all rows
+tce_limbdark_mod,object,0,0.0,1,1,1.0,Limb Darkening Model,False,True,False,3. Metadata,Name of the limb-darkening model used
+tce_ldm_coeff1,float64,0,0.0,9740,9740,0.00923061815682231,Limb Darkening Coeff. 1,False,False,False,6. Potential numerical input,
+tce_ldm_coeff2,float64,0,0.0,9755,9755,0.00923061815682231,Limb Darkening Coeff. 2,False,False,False,6. Potential numerical input,
+tce_ldm_coeff3,float64,0,0.0,9760,9760,0.00923061815682231,Limb Darkening Coeff. 3,False,False,False,6. Potential numerical input,
+tce_ldm_coeff4,float64,0,0.0,9746,9746,0.00923061815682231,Limb Darkening Coeff. 4,False,False,False,6. Potential numerical input,
+tce_num_transits,int64,0,0.0,2593,2593,0.04934452791280012,Number of Transits,False,False,False,6. Potential numerical input,
+tce_trans_mod,object,0,0.0,1,1,1.0,Transit Model,False,True,False,3. Metadata,Name of the transit model used
+tce_full_conv,int64,0,0.0,2,2,0.9473658368930132,Full Convergence Flag,False,False,False,6. Potential numerical input,
+tce_model_snr,float64,0,0.0,9428,9428,0.05199587568124908,Transit Signal-to-Noise (SNR),False,False,False,6. Potential numerical input,
+tce_model_chisq,float64,0,0.0,9125,9125,0.05199587568124908,Chi-Square,False,False,False,6. Potential numerical input,
+tce_model_dof,float64,0,0.0,9512,9512,0.05199587568124908,Degrees of Freedom,False,False,False,6. Potential numerical input,
+tce_robstat,float64,0,0.0,7809,7809,0.0013747729169735355,Robust Statistic,False,False,False,6. Potential numerical input,
+tce_dof1,float64,0,0.0,2562,2562,0.05818235380762999,Degrees of Freedom 1,False,False,False,6. Potential numerical input,
+tce_dof2,int64,0,0.0,2562,2562,0.05818235380762999,Degrees of Freedom 2,False,False,False,6. Potential numerical input,
+tce_chisq1,float64,0,0.0,13081,13081,0.0005891883929886581,Chi-Square 1,False,False,False,6. Potential numerical input,
+tce_chisq2,float64,0,0.0,11858,11858,0.0005891883929886581,Chi-Square 2,False,False,False,6. Potential numerical input,
+tce_chisqgofdof,float64,20367,100.0,0,1,1.0,Chi-Square GOF DOF,True,False,False,4. Empty feature,100% missing
+tce_chisqgof,float64,20367,100.0,0,1,1.0,Chi-Square GOF,True,False,False,4. Empty feature,100% missing
+tce_prad,float64,0,0.0,9984,9984,0.0007855845239848775,Planetary Radius [Earth radii],False,False,False,6. Potential numerical input,
+tce_prad_err,float64,0,0.0,10986,10986,0.05199587568124908,Planetary Radius Unc. [Earth radii],False,False,False,6. Potential numerical input,
+tce_sma,float64,0,0.0,8027,8027,0.0008837825894829872,Orbit Semi-Major Axis [au],False,False,False,6. Potential numerical input,
+tce_sma_err,float64,0,0.0,10565,10565,0.05199587568124908,Orbit Semi-Major Axis Unc. [au],False,False,False,6. Potential numerical input,
+tce_eqt,float64,0,0.0,1405,1405,0.005106299405901704,Equilibrium Temperature [K],False,False,False,6. Potential numerical input,
+tce_eqt_err,float64,0,0.0,2183,2183,0.05199587568124908,Equilibrium Temperature Unc. [K],False,False,False,6. Potential numerical input,
+tce_insol,float64,20367,100.0,0,1,1.0,Insolation Flux [Earth flux],True,False,False,4. Empty feature,100% missing
+tce_insol_err,float64,20367,100.0,0,1,1.0,Insolation Flux [Earth flux],True,False,False,4. Empty feature,100% missing
+tce_nkoi,int64,0,0.0,8,8,0.5246722639564001,Number of Associated KOIs,False,False,False,9. Needs further investigation,"Number of associated KOIs; KOIs come from later vetting, may encode the outcome"
+tce_ioflag,float64,18989,93.23,1,2,0.9323415328718024,Interesting Object Flag,False,False,True,9. Needs further investigation,"Interesting Object Flag; definition unclear, present in only ~7% of rows"
+tce_quarters,object,0,0.0,229,229,0.7120832719595424,Quarters Passed,False,False,False,9. Needs further investigation,17-char 0/1 string; engineer 'number of quarters passed'
+tce_steff,float64,0,0.0,3204,3204,0.010065301713556242,Stellar Effective Temperature [K],False,False,False,6. Potential numerical input,
+tce_steff_err,float64,0,0.0,438,438,0.010752688172043012,Stellar Effective Temperature Unc. [K],False,False,False,6. Potential numerical input,
+tce_slogg,float64,0,0.0,414,414,0.020425197623606815,Stellar Surface Gravity [log10(cm/s**2)],False,False,False,6. Potential numerical input,
+tce_slogg_err,float64,0,0.0,109,109,0.07944223498797073,Stellar Surface Gravity Unc. [log10(cm/s**2)],False,False,False,6. Potential numerical input,
+tce_smet,float64,0,0.0,165,165,0.08680708990032897,Stellar Metallicity [dex],False,False,False,6. Potential numerical input,
+tce_smet_err,float64,0,0.0,67,67,0.23415328718024256,Stellar Metallicity Unc. [dex],False,False,False,6. Potential numerical input,
+tce_sradius,float64,0,0.0,3214,3214,0.010556292041046791,Stellar Radius [Solar radii],False,False,False,6. Potential numerical input,
+tce_sradius_err,float64,0,0.0,2186,2186,0.010752688172043012,Stellar Radius Unc. [Solar radii],False,False,False,6. Potential numerical input,
+tce_steff_prov,object,0,0.0,64,64,0.5316934256395149,Stellar Effective Temperature Provenance,False,False,False,7. Potential categorical input,
+tce_slogg_prov,object,0,0.0,64,64,0.8060097216084843,Stellar Surface Gravity Provenance,False,False,False,7. Potential categorical input,
+tce_smet_prov,object,0,0.0,63,63,0.8105759316541464,Stellar Metallicity Provenance,False,False,False,7. Potential categorical input,
+tce_sradius_prov,object,0,0.0,10,10,0.9728482348897727,Stellar Radius Provenance,False,False,False,7. Potential categorical input,
+tcet_period,float64,20367,100.0,0,1,1.0,Orbital Period [days],True,False,False,4. Empty feature,100% missing
+tcet_period_err,float64,20367,100.0,0,1,1.0,Orbital Period Unc. [days],True,False,False,4. Empty feature,100% missing
+tcet_time0bk,float64,20367,100.0,0,1,1.0,Transit Epoch [BKJD],True,False,False,4. Empty feature,100% missing
+tcet_time0bk_err,float64,20367,100.0,0,1,1.0,Transit Epoch Unc. [BKJD],True,False,False,4. Empty feature,100% missing
+tcet_time0,float64,20367,100.0,0,1,1.0,Transit Epoch [BJD],True,False,False,4. Empty feature,100% missing
+tcet_time0_err,float64,20367,100.0,0,1,1.0,Transit Epoch Unc. [BJD],True,False,False,4. Empty feature,100% missing
+tcet_duration,float64,20367,100.0,0,1,1.0,Transit Duration [hrs],True,False,False,4. Empty feature,100% missing
+tcet_duration_err,float64,20367,100.0,0,1,1.0,Transit Duration Unc. [hrs],True,False,False,4. Empty feature,100% missing
+tcet_ingress,float64,20367,100.0,0,1,1.0,Ingress Duration [hrs],True,False,False,4. Empty feature,100% missing
+tcet_ingress_err,float64,20367,100.0,0,1,1.0,Ingress Duration Unc. [hrs],True,False,False,4. Empty feature,100% missing
+tcet_depth,float64,20367,100.0,0,1,1.0,Transit Depth [ppm],True,False,False,4. Empty feature,100% missing
+tcet_depth_err,float64,20367,100.0,0,1,1.0,Transit Depth Unc. [ppm],True,False,False,4. Empty feature,100% missing
+tcet_full_conv,float64,20367,100.0,0,1,1.0,Full Convergence Flag,True,False,False,4. Empty feature,100% missing
+tcet_model_chisq,float64,20367,100.0,0,1,1.0,Chi-Square,True,False,False,4. Empty feature,100% missing
+tcet_model_dof,float64,20367,100.0,0,1,1.0,Degrees of Freedom,True,False,False,4. Empty feature,100% missing
+wst_robstat,float64,20367,100.0,0,1,1.0,Weak Secondary Robust Statistic,True,False,False,4. Empty feature,100% missing
+wst_depth,float64,20367,100.0,0,1,1.0,Weak Secondary Depth,True,False,False,4. Empty feature,100% missing
+tce_mesmedian,float64,20367,100.0,0,1,1.0,Weak Secondary Median MES,True,False,False,4. Empty feature,100% missing
+tce_mesmad,float64,0,0.0,8495,8495,0.004369813914665881,Weak Secondary MAD-MES,False,False,False,6. Potential numerical input,
+tce_maxmes,float64,0,0.0,9280,9280,0.009574311386065695,Weak Secondary Max MES,False,False,False,6. Potential numerical input,
+tce_minmes,float64,0,0.0,8644,8644,0.004713507143909265,Weak Secondary Min MES,False,False,False,6. Potential numerical input,
+tce_maxmesd,float64,0,0.0,9778,9778,0.0026513477684489617,Weak Secondary Max MES Phase,False,False,False,6. Potential numerical input,
+tce_minmesd,float64,0,0.0,9562,9562,0.0026513477684489617,Weak Secondary Min MES Phase,False,False,False,6. Potential numerical input,
+tce_max_sngle_ev,float64,0,0.0,9645,9645,0.0005891883929886581,Single Event Statistic,False,False,False,6. Potential numerical input,
+tce_max_mult_ev,float64,0,0.0,8046,8046,0.00162026808071881,Multiple Event Statistic (MES),False,False,False,6. Potential numerical input,
+tce_bin_oedp_stat,float64,0,0.0,14323,14323,0.1150390337310355,Odd-Even Depth Comparison Statistic,False,False,False,6. Potential numerical input,
+tce_rmesmad,float64,0,0.0,11143,11143,0.0005400893602396032,Calculated Ratio MES over MAD MES,False,False,False,6. Potential numerical input,
+tce_rsnrmes,float64,0,0.0,6534,6534,0.0036824274561791134,Calculated Ratio SNR over MES,False,False,False,6. Potential numerical input,
+tce_rminmes,float64,0,0.0,10915,10915,0.004713507143909265,Calculated Ratio Min. MES over MES,False,False,False,6. Potential numerical input,
+tce_albedo,float64,20367,100.0,0,1,1.0,Secondary Geometric Albedo,True,False,False,4. Empty feature,100% missing
+tce_albedo_err,float64,20367,100.0,0,1,1.0,Secondary Geometric Albedo Unc.,True,False,False,4. Empty feature,100% missing
+tce_ptemp,float64,20367,100.0,0,1,1.0,Planet Effective Temperature [K],True,False,False,4. Empty feature,100% missing
+tce_ptemp_err,float64,20367,100.0,0,1,1.0,Planet Effective Temperature Unc. [K],True,False,False,4. Empty feature,100% missing
+tce_albedo_stat,float64,20367,100.0,0,1,1.0,Albedo Comparison Statistic,True,False,False,4. Empty feature,100% missing
+tce_ptemp_stat,float64,20367,100.0,0,1,1.0,Effective Temperature Comparison Statistic,True,False,False,4. Empty feature,100% missing
+av_vf_pc,float64,0,0.0,15215,15215,0.010114400746305298,Autovetter Planet Candidate Vote Fraction [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_vf_pc_err,float64,0,0.0,2626,2626,0.010114400746305298,Autovetter Planet Candidate Vote Fraction Unc. [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_vf_afp,float64,0,0.0,19625,19625,0.00014729709824716454,Autovetter Astrophysical False Positive Vote Fraction [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_vf_afp_err,float64,0,0.0,2916,2916,0.001227475818726371,Autovetter Astrophysical False Positive Vote Fraction Unc. [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_vf_ntp,float64,0,0.0,17569,17569,0.005155398438650758,Autovetter Non Transiting Phenomena Vote Fraction [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_vf_ntp_err,float64,0,0.0,2672,2672,0.005155398438650758,Autovetter Non Transiting Phenomena Vote Fraction Unc. [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_pp_pc,float64,0,0.0,10024,10024,0.2939068100358423,Autovetter Planet Candidate Posterior Probabilities [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_pp_afp,float64,0,0.0,16621,16621,0.008985122993077037,Autovetter Astrophysical False Positive Posterior Probabilities [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_pp_ntp,float64,0,0.0,15134,15134,0.05607109539942063,Autovetter Non Transiting Phenomena Posterior Probabilities [percentage],False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+av_training_set,object,0,0.0,4,4,0.47115431825993026,Autovetter Training Set Label,False,False,False,1. Target variable,Original label; used only to build `target`
+av_pred_class,object,0,0.0,3,3,0.5039524721362989,Autovetter Predicted Classification,False,False,False,8. Data leakage risk,NASA Autovetter output (vote fraction / posterior / predicted class)
+boot_fap,float64,0,0.0,16772,16772,0.14891736632788333,Bootstrap False Alarm Probability,False,False,False,6. Potential numerical input,
+boot_mesthresh,float64,0,0.0,15113,15113,0.025286001865763245,Bootstrap MES Threshold,False,False,False,6. Potential numerical input,
+boot_mesmean,float64,0,0.0,18869,18869,0.025286001865763245,Bootstrap Mean of MES Distribution,False,False,False,6. Potential numerical input,
+boot_messtd,float64,0,0.0,7474,7474,0.025286001865763245,Bootstrap Standard Deviation of MES Distribution,False,False,False,6. Potential numerical input,
+tce_cap_stat,float64,20367,100.0,0,1,1.0,Ghost Core Aperture Statistic,True,False,False,4. Empty feature,100% missing
+tce_hap_stat,float64,20367,100.0,0,1,1.0,Ghost Halo Aperture Statistic,True,False,False,4. Empty feature,100% missing
+tce_rb_tpdur,float64,20367,100.0,0,1,1.0,Test Pulse Duration,True,False,False,4. Empty feature,100% missing
+tce_rb_tcount0,float64,20367,100.0,0,1,1.0,Transit Counts 0,True,False,False,4. Empty feature,100% missing
+tce_rb_tcount1,float64,20367,100.0,0,1,1.0,Transit Counts 1,True,False,False,4. Empty feature,100% missing
+tce_rb_tcount2,float64,20367,100.0,0,1,1.0,Transit Counts 2,True,False,False,4. Empty feature,100% missing
+tce_rb_tcount3,float64,20367,100.0,0,1,1.0,Transit Counts 3,True,False,False,4. Empty feature,100% missing
+tce_rb_tcount4,float64,20367,100.0,0,1,1.0,Transit Counts 4,True,False,False,4. Empty feature,100% missing
+tce_fwm_stat,float64,0,0.0,17577,17577,0.0856778121471007,FW Offset Significance,False,False,False,6. Potential numerical input,
+tce_fwm_sra,float64,0,0.0,18179,18179,0.08170079049442726,FW Source &alpha;(OOT) [hrs],False,False,False,9. Needs further investigation,"Absolute sky position of the star (RA); location, not transit property"
+tce_fwm_sra_err,float64,0,0.0,2812,2812,0.08170079049442726,FW Source &alpha;(OOT) Unc. [hrs],False,False,False,6. Potential numerical input,
+tce_fwm_sdec,float64,0,0.0,18651,18651,0.08170079049442726,FW Source &delta;(OOT) [deg],False,False,False,9. Needs further investigation,"Absolute sky position of the star (Dec); location, not transit property"
+tce_fwm_sdec_err,float64,0,0.0,2800,2800,0.08170079049442726,FW Source &delta;(OOT) Unc. [deg],False,False,False,6. Potential numerical input,
+tce_fwm_srao,float64,0,0.0,14181,14181,0.07880394756223302,FW Source &Delta;&alpha;(OOT) [sec],False,False,False,6. Potential numerical input,
+tce_fwm_srao_err,float64,0,0.0,2840,2840,0.07880394756223302,FW Source &Delta;&alpha;(OOT) Unc. [sec],False,False,False,6. Potential numerical input,
+tce_fwm_sdeco,float64,0,0.0,14185,14185,0.07880394756223302,FW Source &Delta;&delta;(OOT) [arcsec],False,False,False,6. Potential numerical input,
+tce_fwm_sdeco_err,float64,0,0.0,2836,2836,0.07880394756223302,FW Source &Delta;&delta;(OOT) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_fwm_prao,float64,0,0.0,15052,15052,0.0825354740511612,FW &Delta;&alpha;(OOT) [sec],False,False,False,6. Potential numerical input,
+tce_fwm_prao_err,float64,0,0.0,3071,3071,0.0825354740511612,FW &Delta;&alpha;(OOT) Unc. [sec],False,False,False,6. Potential numerical input,
+tce_fwm_pdeco,float64,0,0.0,15052,15052,0.08258457308391025,FW &Delta;&delta;(OOT) [arcsec],False,False,False,6. Potential numerical input,
+tce_fwm_pdeco_err,float64,0,0.0,3112,3112,0.08258457308391025,FW &Delta;&delta;(OOT) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_dicco_mra,float64,0,0.0,18263,18263,0.07865665046398586,PRF &Delta;&alpha;<sub>SQ</sub>(OOT) [arcsec],False,False,False,6. Potential numerical input,
+tce_dicco_mra_err,float64,0,0.0,1480,1480,0.07865665046398586,PRF &Delta;&alpha;<sub>SQ</sub>(OOT) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_dicco_mdec,float64,0,0.0,18287,18287,0.07865665046398586,PRF &Delta;&delta;<sub>SQ</sub>(OOT) [arcsec],False,False,False,6. Potential numerical input,
+tce_dicco_mdec_err,float64,0,0.0,1483,1483,0.07865665046398586,PRF &Delta;&delta;<sub>SQ</sub>(OOT) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_dicco_msky,float64,0,0.0,17693,17693,0.07865665046398586,PRF &Delta;&theta;<sub>SQ</sub>(OOT) [arcsec],False,False,False,6. Potential numerical input,
+tce_dicco_msky_err,float64,0,0.0,1515,1515,0.07865665046398586,PRF &Delta;&theta;<sub>SQ</sub>(OOT) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_dikco_mra,float64,0,0.0,18240,18240,0.07659449108852556,PRF &Delta;&alpha;<sub>SQ</sub>(KIC) [arcsec],False,False,False,6. Potential numerical input,
+tce_dikco_mra_err,float64,0,0.0,1482,1482,0.07659449108852556,PRF &Delta;&alpha;<sub>SQ</sub>(KIC) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_dikco_mdec,float64,0,0.0,18217,18217,0.07659449108852556,PRF &Delta;&delta;<sub>SQ</sub>(KIC) [arcsec],False,False,False,6. Potential numerical input,
+tce_dikco_mdec_err,float64,0,0.0,1493,1493,0.07659449108852556,PRF &Delta;&delta;<sub>SQ</sub>(KIC) Unc. [arcsec],False,False,False,6. Potential numerical input,
+tce_dikco_msky,float64,0,0.0,17571,17571,0.07659449108852556,PRF &Delta;&theta;<sub>SQ</sub>(KIC) [arcsec],False,False,False,6. Potential numerical input,
+tce_dikco_msky_err,float64,0,0.0,1505,1505,0.07659449108852556,PRF &Delta;&theta;<sub>SQ</sub>(KIC) Unc. [arcsec],False,False,False,6. Potential numerical input,

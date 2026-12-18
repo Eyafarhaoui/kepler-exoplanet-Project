@@ -1,0 +1,162 @@
+column,dtype,n_missing,pct_missing,n_unique,definition,final_decision,category_or_reason
+rowid,int64,0.0,0.0,20367.0,(no definition),EXCLUDED,Identifier
+kepid,int64,0.0,0.0,12669.0,KepID,EXCLUDED,Identifier
+tce_plnt_num,int64,0.0,0.0,8.0,Planet Number,RETAINED,Input feature
+tce_rogue_flag,float64,20367.0,100.0,0.0,Rogue Flag,EXCLUDED,Empty (100% missing)
+tce_delivname,object,0.0,0.0,1.0,Delivery Name,EXCLUDED,Metadata / constant text
+rowupdate,object,0.0,0.0,1.0,Date of Last Update,EXCLUDED,Metadata / constant text
+tce_datalink_dvs,object,0.0,0.0,20367.0,Link to DV Summary,EXCLUDED,Identifier
+tce_datalink_dvr,object,0.0,0.0,12669.0,Link to DV Report,EXCLUDED,Identifier
+tce_period,float64,0.0,0.0,19308.0,Orbital Period [days],RETAINED,Input feature
+tce_period_err,float64,0.0,0.0,19104.0,Orbital Period Unc. [days],RETAINED,Input feature
+tce_time0bk,float64,0.0,0.0,8021.0,Transit Epoch [BKJD],EXCLUDED,Observation epoch / sky position
+tce_time0bk_err,float64,0.0,0.0,19171.0,Transit Epoch Unc. [BKJD],RETAINED,Input feature
+tce_time0,float64,0.0,0.0,50.0,Transit Epoch [BJD],EXCLUDED,Observation epoch / sky position
+tce_time0_err,float64,0.0,0.0,19171.0,Transit Epoch Unc. [BJD],EXCLUDED,Observation epoch / sky position
+tce_ror,float64,0.0,0.0,20220.0,Planet-Star Radius Ratio,EXCLUDED,Near-duplicate (|rho| >= 0.99)
+tce_ror_err,float64,0.0,0.0,19308.0,Planet-Star Radius Ratio Unc.,RETAINED,Input feature
+tce_dor,float64,0.0,0.0,20355.0,Planet-Star Distance over Star Radius,RETAINED,Input feature
+tce_dor_err,float64,0.0,0.0,19308.0,Planet-Star Distance over Star Radius Unc.,RETAINED,Input feature
+tce_incl,float64,0.0,0.0,4996.0,Inclination [deg],RETAINED,Input feature
+tce_incl_err,float64,0.0,0.0,14211.0,Inclination Unc. [deg],RETAINED,Input feature
+tce_impact,float64,0.0,0.0,8393.0,Impact Parameter,RETAINED,Input feature
+tce_impact_err,float64,0.0,0.0,14548.0,Impact Parameter Unc.,RETAINED,Input feature
+tce_duration,float64,0.0,0.0,7568.0,Transit Duration [hrs],RETAINED,Input feature
+tce_duration_err,float64,0.0,0.0,12532.0,Transit Duration Unc. [hrs],RETAINED,Input feature
+tce_ingress,float64,0.0,0.0,11997.0,Ingress Duration [hrs],RETAINED,Input feature
+tce_ingress_err,float64,0.0,0.0,11362.0,Ingress Duration Unc. [hrs],RETAINED,Input feature
+tce_depth,float64,0.0,0.0,13291.0,Transit Depth [ppm],RETAINED,Input feature
+tce_depth_err,float64,0.0,0.0,10980.0,Transit Depth Unc. [ppm],RETAINED,Input feature
+tce_eccen,int64,0.0,0.0,1.0,Eccentricity,EXCLUDED,Constant numeric
+tce_eccen_err,int64,0.0,0.0,1.0,Eccentricity  Unc.,EXCLUDED,Constant numeric
+tce_longp,int64,0.0,0.0,1.0,Long. of Periastron [deg],EXCLUDED,Constant numeric
+tce_longp_err,int64,0.0,0.0,1.0,Long. of Periastron Unc. [deg],EXCLUDED,Constant numeric
+tce_limbdark_mod,object,0.0,0.0,1.0,Limb Darkening Model,EXCLUDED,Metadata / constant text
+tce_ldm_coeff1,float64,0.0,0.0,9740.0,Limb Darkening Coeff. 1,RETAINED,Input feature
+tce_ldm_coeff2,float64,0.0,0.0,9755.0,Limb Darkening Coeff. 2,RETAINED,Input feature
+tce_ldm_coeff3,float64,0.0,0.0,9760.0,Limb Darkening Coeff. 3,RETAINED,Input feature
+tce_ldm_coeff4,float64,0.0,0.0,9746.0,Limb Darkening Coeff. 4,EXCLUDED,Near-duplicate (|rho| >= 0.99)
+tce_num_transits,int64,0.0,0.0,2593.0,Number of Transits,RETAINED,Input feature
+tce_trans_mod,object,0.0,0.0,1.0,Transit Model,EXCLUDED,Metadata / constant text
+tce_full_conv,int64,0.0,0.0,2.0,Full Convergence Flag,RETAINED,Input feature
+tce_model_snr,float64,0.0,0.0,9428.0,Transit Signal-to-Noise (SNR),RETAINED,Input feature
+tce_model_chisq,float64,0.0,0.0,9125.0,Chi-Square,RETAINED,Input feature
+tce_model_dof,float64,0.0,0.0,9512.0,Degrees of Freedom,RETAINED,Input feature
+tce_robstat,float64,0.0,0.0,7809.0,Robust Statistic,RETAINED,Input feature
+tce_dof1,float64,0.0,0.0,2562.0,Degrees of Freedom 1,EXCLUDED,Near-duplicate (|rho| >= 0.99)
+tce_dof2,int64,0.0,0.0,2562.0,Degrees of Freedom 2,EXCLUDED,Near-duplicate (|rho| >= 0.99)
+tce_chisq1,float64,0.0,0.0,13081.0,Chi-Square 1,RETAINED,Input feature
+tce_chisq2,float64,0.0,0.0,11858.0,Chi-Square 2,RETAINED,Input feature
+tce_chisqgofdof,float64,20367.0,100.0,0.0,Chi-Square GOF DOF,EXCLUDED,Empty (100% missing)
+tce_chisqgof,float64,20367.0,100.0,0.0,Chi-Square GOF,EXCLUDED,Empty (100% missing)
+tce_prad,float64,0.0,0.0,9984.0,Planetary Radius [Earth radii],RETAINED,Input feature
+tce_prad_err,float64,0.0,0.0,10986.0,Planetary Radius Unc. [Earth radii],RETAINED,Input feature
+tce_sma,float64,0.0,0.0,8027.0,Orbit Semi-Major Axis [au],RETAINED,Input feature
+tce_sma_err,float64,0.0,0.0,10565.0,Orbit Semi-Major Axis Unc. [au],RETAINED,Input feature
+tce_eqt,float64,0.0,0.0,1405.0,Equilibrium Temperature [K],RETAINED,Input feature
+tce_eqt_err,float64,0.0,0.0,2183.0,Equilibrium Temperature Unc. [K],RETAINED,Input feature
+tce_insol,float64,20367.0,100.0,0.0,Insolation Flux [Earth flux],EXCLUDED,Empty (100% missing)
+tce_insol_err,float64,20367.0,100.0,0.0,Insolation Flux [Earth flux],EXCLUDED,Empty (100% missing)
+tce_nkoi,int64,0.0,0.0,8.0,Number of Associated KOIs,EXCLUDED,Vetting-process outcome (leakage)
+tce_ioflag,float64,18989.0,93.23,1.0,Interesting Object Flag,EXCLUDED,Vetting-process outcome (leakage)
+tce_quarters,object,0.0,0.0,229.0,Quarters Passed,EXCLUDED,Replaced by engineered feature
+tce_steff,float64,0.0,0.0,3204.0,Stellar Effective Temperature [K],RETAINED,Input feature
+tce_steff_err,float64,0.0,0.0,438.0,Stellar Effective Temperature Unc. [K],EXCLUDED,Stellar uncertainties (pending test)
+tce_slogg,float64,0.0,0.0,414.0,Stellar Surface Gravity [log10(cm/s**2)],RETAINED,Input feature
+tce_slogg_err,float64,0.0,0.0,109.0,Stellar Surface Gravity Unc. [log10(cm/s**2)],EXCLUDED,Stellar uncertainties (pending test)
+tce_smet,float64,0.0,0.0,165.0,Stellar Metallicity [dex],RETAINED,Input feature
+tce_smet_err,float64,0.0,0.0,67.0,Stellar Metallicity Unc. [dex],EXCLUDED,Stellar uncertainties (pending test)
+tce_sradius,float64,0.0,0.0,3214.0,Stellar Radius [Solar radii],RETAINED,Input feature
+tce_sradius_err,float64,0.0,0.0,2186.0,Stellar Radius Unc. [Solar radii],EXCLUDED,Stellar uncertainties (pending test)
+tce_steff_prov,object,0.0,0.0,64.0,Stellar Effective Temperature Provenance,EXCLUDED,Provenance codes (source proxy)
+tce_slogg_prov,object,0.0,0.0,64.0,Stellar Surface Gravity Provenance,EXCLUDED,Provenance codes (source proxy)
+tce_smet_prov,object,0.0,0.0,63.0,Stellar Metallicity Provenance,EXCLUDED,Provenance codes (source proxy)
+tce_sradius_prov,object,0.0,0.0,10.0,Stellar Radius Provenance,EXCLUDED,Provenance codes (source proxy)
+tcet_period,float64,20367.0,100.0,0.0,Orbital Period [days],EXCLUDED,Empty (100% missing)
+tcet_period_err,float64,20367.0,100.0,0.0,Orbital Period Unc. [days],EXCLUDED,Empty (100% missing)
+tcet_time0bk,float64,20367.0,100.0,0.0,Transit Epoch [BKJD],EXCLUDED,Empty (100% missing)
+tcet_time0bk_err,float64,20367.0,100.0,0.0,Transit Epoch Unc. [BKJD],EXCLUDED,Empty (100% missing)
+tcet_time0,float64,20367.0,100.0,0.0,Transit Epoch [BJD],EXCLUDED,Empty (100% missing)
+tcet_time0_err,float64,20367.0,100.0,0.0,Transit Epoch Unc. [BJD],EXCLUDED,Empty (100% missing)
+tcet_duration,float64,20367.0,100.0,0.0,Transit Duration [hrs],EXCLUDED,Empty (100% missing)
+tcet_duration_err,float64,20367.0,100.0,0.0,Transit Duration Unc. [hrs],EXCLUDED,Empty (100% missing)
+tcet_ingress,float64,20367.0,100.0,0.0,Ingress Duration [hrs],EXCLUDED,Empty (100% missing)
+tcet_ingress_err,float64,20367.0,100.0,0.0,Ingress Duration Unc. [hrs],EXCLUDED,Empty (100% missing)
+tcet_depth,float64,20367.0,100.0,0.0,Transit Depth [ppm],EXCLUDED,Empty (100% missing)
+tcet_depth_err,float64,20367.0,100.0,0.0,Transit Depth Unc. [ppm],EXCLUDED,Empty (100% missing)
+tcet_full_conv,float64,20367.0,100.0,0.0,Full Convergence Flag,EXCLUDED,Empty (100% missing)
+tcet_model_chisq,float64,20367.0,100.0,0.0,Chi-Square,EXCLUDED,Empty (100% missing)
+tcet_model_dof,float64,20367.0,100.0,0.0,Degrees of Freedom,EXCLUDED,Empty (100% missing)
+wst_robstat,float64,20367.0,100.0,0.0,Weak Secondary Robust Statistic,EXCLUDED,Empty (100% missing)
+wst_depth,float64,20367.0,100.0,0.0,Weak Secondary Depth,EXCLUDED,Empty (100% missing)
+tce_mesmedian,float64,20367.0,100.0,0.0,Weak Secondary Median MES,EXCLUDED,Empty (100% missing)
+tce_mesmad,float64,0.0,0.0,8495.0,Weak Secondary MAD-MES,RETAINED,Input feature
+tce_maxmes,float64,0.0,0.0,9280.0,Weak Secondary Max MES,RETAINED,Input feature
+tce_minmes,float64,0.0,0.0,8644.0,Weak Secondary Min MES,RETAINED,Input feature
+tce_maxmesd,float64,0.0,0.0,9778.0,Weak Secondary Max MES Phase,RETAINED,Input feature
+tce_minmesd,float64,0.0,0.0,9562.0,Weak Secondary Min MES Phase,RETAINED,Input feature
+tce_max_sngle_ev,float64,0.0,0.0,9645.0,Single Event Statistic,RETAINED,Input feature
+tce_max_mult_ev,float64,0.0,0.0,8046.0,Multiple Event Statistic (MES),RETAINED,Input feature
+tce_bin_oedp_stat,float64,0.0,0.0,14323.0,Odd-Even Depth Comparison Statistic,RETAINED,Input feature
+tce_rmesmad,float64,0.0,0.0,11143.0,Calculated Ratio MES over MAD MES,RETAINED,Input feature
+tce_rsnrmes,float64,0.0,0.0,6534.0,Calculated Ratio SNR over MES,RETAINED,Input feature
+tce_rminmes,float64,0.0,0.0,10915.0,Calculated Ratio Min. MES over MES,RETAINED,Input feature
+tce_albedo,float64,20367.0,100.0,0.0,Secondary Geometric Albedo,EXCLUDED,Empty (100% missing)
+tce_albedo_err,float64,20367.0,100.0,0.0,Secondary Geometric Albedo Unc.,EXCLUDED,Empty (100% missing)
+tce_ptemp,float64,20367.0,100.0,0.0,Planet Effective Temperature [K],EXCLUDED,Empty (100% missing)
+tce_ptemp_err,float64,20367.0,100.0,0.0,Planet Effective Temperature Unc. [K],EXCLUDED,Empty (100% missing)
+tce_albedo_stat,float64,20367.0,100.0,0.0,Albedo Comparison Statistic,EXCLUDED,Empty (100% missing)
+tce_ptemp_stat,float64,20367.0,100.0,0.0,Effective Temperature Comparison Statistic,EXCLUDED,Empty (100% missing)
+av_vf_pc,float64,0.0,0.0,15215.0,Autovetter Planet Candidate Vote Fraction [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_vf_pc_err,float64,0.0,0.0,2626.0,Autovetter Planet Candidate Vote Fraction Unc. [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_vf_afp,float64,0.0,0.0,19625.0,Autovetter Astrophysical False Positive Vote Fraction [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_vf_afp_err,float64,0.0,0.0,2916.0,Autovetter Astrophysical False Positive Vote Fraction Unc. [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_vf_ntp,float64,0.0,0.0,17569.0,Autovetter Non Transiting Phenomena Vote Fraction [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_vf_ntp_err,float64,0.0,0.0,2672.0,Autovetter Non Transiting Phenomena Vote Fraction Unc. [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_pp_pc,float64,0.0,0.0,10024.0,Autovetter Planet Candidate Posterior Probabilities [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_pp_afp,float64,0.0,0.0,16621.0,Autovetter Astrophysical False Positive Posterior Probabilities [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_pp_ntp,float64,0.0,0.0,15134.0,Autovetter Non Transiting Phenomena Posterior Probabilities [percentage],EXCLUDED,NASA Autovetter output (leakage)
+av_training_set,object,0.0,0.0,4.0,Autovetter Training Set Label,EXCLUDED,Target
+av_pred_class,object,0.0,0.0,3.0,Autovetter Predicted Classification,EXCLUDED,NASA Autovetter output (leakage)
+boot_fap,float64,0.0,0.0,16772.0,Bootstrap False Alarm Probability,RETAINED,Input feature
+boot_mesthresh,float64,0.0,0.0,15113.0,Bootstrap MES Threshold,RETAINED,Input feature
+boot_mesmean,float64,0.0,0.0,18869.0,Bootstrap Mean of MES Distribution,RETAINED,Input feature
+boot_messtd,float64,0.0,0.0,7474.0,Bootstrap Standard Deviation of MES Distribution,RETAINED,Input feature
+tce_cap_stat,float64,20367.0,100.0,0.0,Ghost Core Aperture Statistic,EXCLUDED,Empty (100% missing)
+tce_hap_stat,float64,20367.0,100.0,0.0,Ghost Halo Aperture Statistic,EXCLUDED,Empty (100% missing)
+tce_rb_tpdur,float64,20367.0,100.0,0.0,Test Pulse Duration,EXCLUDED,Empty (100% missing)
+tce_rb_tcount0,float64,20367.0,100.0,0.0,Transit Counts 0,EXCLUDED,Empty (100% missing)
+tce_rb_tcount1,float64,20367.0,100.0,0.0,Transit Counts 1,EXCLUDED,Empty (100% missing)
+tce_rb_tcount2,float64,20367.0,100.0,0.0,Transit Counts 2,EXCLUDED,Empty (100% missing)
+tce_rb_tcount3,float64,20367.0,100.0,0.0,Transit Counts 3,EXCLUDED,Empty (100% missing)
+tce_rb_tcount4,float64,20367.0,100.0,0.0,Transit Counts 4,EXCLUDED,Empty (100% missing)
+tce_fwm_stat,float64,0.0,0.0,17577.0,FW Offset Significance,RETAINED,Input feature
+tce_fwm_sra,float64,0.0,0.0,18179.0,FW Source &alpha;(OOT) [hrs],EXCLUDED,Observation epoch / sky position
+tce_fwm_sra_err,float64,0.0,0.0,2812.0,FW Source &alpha;(OOT) Unc. [hrs],EXCLUDED,Observation epoch / sky position
+tce_fwm_sdec,float64,0.0,0.0,18651.0,FW Source &delta;(OOT) [deg],EXCLUDED,Observation epoch / sky position
+tce_fwm_sdec_err,float64,0.0,0.0,2800.0,FW Source &delta;(OOT) Unc. [deg],EXCLUDED,Observation epoch / sky position
+tce_fwm_srao,float64,0.0,0.0,14181.0,FW Source &Delta;&alpha;(OOT) [sec],RETAINED,Input feature
+tce_fwm_srao_err,float64,0.0,0.0,2840.0,FW Source &Delta;&alpha;(OOT) Unc. [sec],RETAINED,Input feature
+tce_fwm_sdeco,float64,0.0,0.0,14185.0,FW Source &Delta;&delta;(OOT) [arcsec],RETAINED,Input feature
+tce_fwm_sdeco_err,float64,0.0,0.0,2836.0,FW Source &Delta;&delta;(OOT) Unc. [arcsec],RETAINED,Input feature
+tce_fwm_prao,float64,0.0,0.0,15052.0,FW &Delta;&alpha;(OOT) [sec],RETAINED,Input feature
+tce_fwm_prao_err,float64,0.0,0.0,3071.0,FW &Delta;&alpha;(OOT) Unc. [sec],RETAINED,Input feature
+tce_fwm_pdeco,float64,0.0,0.0,15052.0,FW &Delta;&delta;(OOT) [arcsec],RETAINED,Input feature
+tce_fwm_pdeco_err,float64,0.0,0.0,3112.0,FW &Delta;&delta;(OOT) Unc. [arcsec],RETAINED,Input feature
+tce_dicco_mra,float64,0.0,0.0,18263.0,PRF &Delta;&alpha;<sub>SQ</sub>(OOT) [arcsec],RETAINED,Input feature
+tce_dicco_mra_err,float64,0.0,0.0,1480.0,PRF &Delta;&alpha;<sub>SQ</sub>(OOT) Unc. [arcsec],RETAINED,Input feature
+tce_dicco_mdec,float64,0.0,0.0,18287.0,PRF &Delta;&delta;<sub>SQ</sub>(OOT) [arcsec],RETAINED,Input feature
+tce_dicco_mdec_err,float64,0.0,0.0,1483.0,PRF &Delta;&delta;<sub>SQ</sub>(OOT) Unc. [arcsec],RETAINED,Input feature
+tce_dicco_msky,float64,0.0,0.0,17693.0,PRF &Delta;&theta;<sub>SQ</sub>(OOT) [arcsec],RETAINED,Input feature
+tce_dicco_msky_err,float64,0.0,0.0,1515.0,PRF &Delta;&theta;<sub>SQ</sub>(OOT) Unc. [arcsec],RETAINED,Input feature
+tce_dikco_mra,float64,0.0,0.0,18240.0,PRF &Delta;&alpha;<sub>SQ</sub>(KIC) [arcsec],RETAINED,Input feature
+tce_dikco_mra_err,float64,0.0,0.0,1482.0,PRF &Delta;&alpha;<sub>SQ</sub>(KIC) Unc. [arcsec],RETAINED,Input feature
+tce_dikco_mdec,float64,0.0,0.0,18217.0,PRF &Delta;&delta;<sub>SQ</sub>(KIC) [arcsec],RETAINED,Input feature
+tce_dikco_mdec_err,float64,0.0,0.0,1493.0,PRF &Delta;&delta;<sub>SQ</sub>(KIC) Unc. [arcsec],RETAINED,Input feature
+tce_dikco_msky,float64,0.0,0.0,17571.0,PRF &Delta;&theta;<sub>SQ</sub>(KIC) [arcsec],RETAINED,Input feature
+tce_dikco_msky_err,float64,0.0,0.0,1505.0,PRF &Delta;&theta;<sub>SQ</sub>(KIC) Unc. [arcsec],RETAINED,Input feature
+n_quarters,,,,,,ENGINEERED INPUT,Count of '1' in tce_quarters (quarters with data)
+boot_failed,,,,,,ENGINEERED INPUT,boot_fap == -1 (bootstrap test failed)
+fwm_failed,,,,,,ENGINEERED INPUT,FWM centroid test failed
+prf_centroid_failed,,,,,,ENGINEERED INPUT,PRF centroid test failed
+oedp_zero,,,,,,ENGINEERED INPUT,tce_bin_oedp_stat == 0 (statistic not computed)

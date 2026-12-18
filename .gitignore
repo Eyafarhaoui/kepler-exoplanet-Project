@@ -1,0 +1,7 @@
+ml_project_env/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+mlruns/
+mlflow.db
